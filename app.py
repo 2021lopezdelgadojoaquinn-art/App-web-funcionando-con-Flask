@@ -50,5 +50,3 @@ def inicio():
 if __name__ == "__main__":
     app.run(debug=True)
 
-from google.colab import drive
-drive.mount('/content/drive')
